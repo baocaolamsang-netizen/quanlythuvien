@@ -1,0 +1,5 @@
+{
+  "name": "LibroManager AI",
+  "description": "Hệ thống quản lý thư viện thông minh tích hợp AI, hỗ trợ quản lý sách, mượn trả và gợi ý thông minh.",
+  "requestFramePermissions": []
+}
